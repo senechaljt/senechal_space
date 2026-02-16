@@ -1,0 +1,18 @@
+Question Column Name,Text Value,Numeric Value,Notes
+How satisfied are you with our service?,Very Dissatisfied,1,Standard 5-point Likert scale
+How satisfied are you with our service?,Dissatisfied,2,
+How satisfied are you with our service?,Neutral,3,
+How satisfied are you with our service?,Satisfied,4,
+How satisfied are you with our service?,Very Satisfied,5,
+,,
+The product met my expectations,Strongly Disagree,1,Agreement scale
+The product met my expectations,Disagree,2,
+The product met my expectations,Neither Agree nor Disagree,3,
+The product met my expectations,Agree,4,
+The product met my expectations,Strongly Agree,5,
+,,
+I would recommend this to a friend,Strongly Disagree,1,
+I would recommend this to a friend,Disagree,2,
+I would recommend this to a friend,Neither Agree nor Disagree,3,
+I would recommend this to a friend,Agree,4,
+I would recommend this to a friend,Strongly Agree,5,
