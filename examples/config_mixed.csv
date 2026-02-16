@@ -1,0 +1,35 @@
+Question Column Name,Text Value,Numeric Value,Notes
+Overall satisfaction,Very Dissatisfied,1,5-point Likert scale
+Overall satisfaction,Dissatisfied,2,
+Overall satisfaction,Neutral,3,
+Overall satisfaction,Satisfied,4,
+Overall satisfaction,Very Satisfied,5,
+,,
+How often do you use our product?,Never,1,Frequency scale
+How often do you use our product?,Rarely,2,
+How often do you use our product?,Sometimes,3,
+How often do you use our product?,Often,4,
+How often do you use our product?,Always,5,
+,,
+Would you purchase again?,Yes,1,Binary Yes/No
+Would you purchase again?,No,0,
+Would you purchase again?,Maybe,0.5,Include maybe as middle option
+,,
+Gender,Male,1,Demographic coding
+Gender,Female,2,
+Gender,Non-binary,3,
+Gender,Prefer not to say,0,
+,,
+Age Range,Under 18,1,Age brackets
+Age Range,18-24,2,
+Age Range,25-34,3,
+Age Range,35-44,4,
+Age Range,45-54,5,
+Age Range,55-64,6,
+Age Range,65 or older,7,
+,,
+Which feature is most important to you?,Price,1,Multiple choice weighted
+Which feature is most important to you?,Quality,2,
+Which feature is most important to you?,Customer Service,3,
+Which feature is most important to you?,Convenience,4,
+Which feature is most important to you?,Brand Reputation,5,
